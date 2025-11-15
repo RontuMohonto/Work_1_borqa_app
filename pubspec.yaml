@@ -1,0 +1,37 @@
+name: work_one
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  country_code_picker: ^3.0.0   # ← Country code package
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/dada.png
+    - assets/google.png
+    - assets/facebook.png
+    - assets/banner.png
+    - assets/container_one.png
+    - assets/conatiner_2.png
+    - assets/red_dress.png
+    - assets/yellow_dress.png
+    - assets/perty_abeya.png
+    - assets/black_borka.png
+    - assets/profile.png
+
